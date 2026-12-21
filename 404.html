@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050B1A">
+<title>Página não encontrada · AlexZone</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(170deg,#050B1A 0%,#0A1A3A 60%,#0B3D91 100%);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;overflow:hidden}
+.st{position:fixed;inset:0;pointer-events:none}
+.st i{position:absolute;width:2px;height:2px;border-radius:50%;background:#9CC8FF;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.box{position:relative;max-width:420px}
+.n{font-size:112px;font-weight:900;letter-spacing:-.04em;line-height:1;background:linear-gradient(135deg,#7FC4FF,#1677FF);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(22,119,255,.45)}
+.orb{width:92px;height:92px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7FC4FF,#1565E8 55%,#071A45);box-shadow:0 0 40px rgba(22,119,255,.7);animation:fl 4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+h1{margin:8px 0 6px;font-size:24px}
+p{margin:0 0 22px;color:#CFE3FF;font-size:16px;line-height:1.45}
+a.b{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:26px;background:#1677FF;color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 22px rgba(22,119,255,.5)}
+.t{margin-top:22px;font-size:13px;color:#8FB3E6}
+@media (prefers-reduced-motion:reduce){.st i,.orb{animation:none}}
+</style>
+</head>
+<body>
+<div class="st" id="st" aria-hidden="true"></div>
+<main class="box">
+ <div class="orb" aria-hidden="true"></div>
+ <div class="n">404</div>
+ <h1>Esta página não existe</h1>
+ <p>O endereço pode estar errado ou a página foi movida. Volta ao AlexZone e continua a explorar.</p>
+ <a class="b" id="home" href="/">Voltar ao AlexZone</a>
+ <div class="t">AlexZone · Feito para o Mundo Todo!</div>
+</main>
+<script>
+(function(){
+ var h=location.hostname,seg=location.pathname.split("/")[1],base="/";
+ if(/\.github\.io$/.test(h)&&seg)base="/"+seg+"/";
+ document.getElementById("home").href=base;
+ var st=document.getElementById("st");
+ for(var i=0;i<40;i++){var e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.top=Math.random()*100+"%";e.style.animationDelay=(Math.random()*2.4)+"s";st.appendChild(e)}
+})();
+</script>
+</body>
+</html>
